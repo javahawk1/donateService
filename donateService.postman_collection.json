@@ -1,0 +1,463 @@
+{
+	"info": {
+		"_postman_id": "13cd7532-3f1c-4636-ab67-42adfad1dbe5",
+		"name": "donateService",
+		"description": "Complete API for managing recipients, cards, and social media",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47816363",
+		"_collection_link": "https://djakhadeveloper-7666770.postman.co/workspace/Javokhir-Mamadiyarov's-Workspac~f99bb661-a242-4c94-88fa-a9c1c8a9848a/collection/47816363-13cd7532-3f1c-4636-ab67-42adfad1dbe5?action=share&source=collection_link&creator=47816363"
+	},
+	"item": [
+		{
+			"name": "RECIPIENTS",
+			"item": [
+				{
+					"name": "Create Recipient",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"John Doe\",\n    \"full_name\": \"John Alexander Doe\",\n    \"email\": \"john.doe@example.com\",\n    \"password\": \"password123\",\n    \"address\": \"123 Main Street, Tashkent\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/recipients",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipients"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Recipients",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipients",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipients"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Recipient by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipients/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipients",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Recipient",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"John Updated\",\n    \"address\": \"456 New Street, Samarkand\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/recipients/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipients",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Recipient",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipients/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipients",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CARDS",
+			"item": [
+				{
+					"name": "Create Card",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"card_type\": \"UzCard\",\n    \"card_number\": \"8600123456789012\",\n    \"expiry_date\": \"12/25\",\n    \"recipientId\": 1\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/cards",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"cards"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Cards",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/cards",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"cards"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Card by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/cards/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"cards",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Card",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"expiry_date\": \"06/26\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/cards/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"cards",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Card",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/cards/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"cards",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SOCIAL MEDIA",
+			"item": [
+				{
+					"name": "Create Social Media",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"social_media\": \"Telegram\",\n    \"iconic_url\": \"https://telegram.org/favicon.ico\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/social-media",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"social-media"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Social Media",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/social-media",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"social-media"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Social Media by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/social-media/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"social-media",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Social Media",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"iconic_url\": \"https://new-telegram-icon.com/icon.ico\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/social-media/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"social-media",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Social Media",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/social-media/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"social-media",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "RECIPIENT SOCIAL",
+			"item": [
+				{
+					"name": "Create Recipient Social",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"recipientId\": 1,\n    \"socialId\": 1,\n    \"social_url\": \"https://t.me/johndoe\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/recipient-social",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipient-social"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get All Recipient Socials",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipient-social",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipient-social"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Recipient Social by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipient-social/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipient-social",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Recipient Social",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"social_url\": \"https://t.me/johndoe_updated\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/recipient-social/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipient-social",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Recipient Social",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/recipient-social/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"recipient-social",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:3000",
+			"type": "string"
+		}
+	]
+}
